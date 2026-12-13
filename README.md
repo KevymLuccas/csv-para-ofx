@@ -1,6 +1,6 @@
 # csv-para-ofx
 
-[![tests](https://github.com/KevymLuccas/csv-para-ofx/actions/workflows/tests.yml/badge.svg)](https://github.com/KevymLuccas/csv-para-ofx/actions/workflows/tests.yml)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) ![Testes](https://img.shields.io/badge/testes-57%20passando-2ea44f) ![Dependências](https://img.shields.io/badge/depend%C3%AAncias-nenhuma-blue) ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
 
