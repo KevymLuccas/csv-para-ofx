@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-para-ofx"
+version = "0.1.0"
+description = "Converte extratos bancários em CSV (formato brasileiro) para OFX, pronto para importar em sistemas contábeis e ERPs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Kevym Luccas" }]
+keywords = ["ofx", "csv", "extrato", "conciliacao", "contabilidade", "brasil"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: OS Independent",
+    "Natural Language :: Portuguese (Brazilian)",
+    "Topic :: Office/Business :: Financial :: Accounting",
+    "Environment :: Console",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+csv-para-ofx = "csv_para_ofx.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/KevymLuccas/csv-para-ofx"
+Issues = "https://github.com/KevymLuccas/csv-para-ofx/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

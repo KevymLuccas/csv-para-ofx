@@ -1,0 +1,152 @@
+OFXHEADER:100
+DATA:OFXSGML
+VERSION:102
+SECURITY:NONE
+ENCODING:USASCII
+CHARSET:1252
+COMPRESSION:NONE
+OLDFILEUID:NONE
+NEWFILEUID:NONE
+
+<OFX>
+  <SIGNONMSGSRSV1>
+    <SONRS>
+      <STATUS>
+        <CODE>0
+        <SEVERITY>INFO
+      </STATUS>
+      <DTSERVER>20261213164209
+      <LANGUAGE>POR
+    </SONRS>
+  </SIGNONMSGSRSV1>
+  <BANKMSGSRSV1>
+    <STMTTRNRS>
+      <TRNUID>1
+      <STATUS>
+        <CODE>0
+        <SEVERITY>INFO
+      </STATUS>
+      <STMTRS>
+        <CURDEF>BRL
+        <BANKACCTFROM>
+          <BANKID>0000
+          <BRANCHID>0001
+          <ACCTID>12345-6
+          <ACCTTYPE>CHECKING
+        </BANKACCTFROM>
+        <BANKTRANLIST>
+          <DTSTART>20260302
+          <DTEND>20260328
+          <STMTTRN>
+            <TRNTYPE>CREDIT
+            <DTPOSTED>20260302
+            <TRNAMT>3200.00
+            <FITID>8cda31279aa37d8434792563ac20634cf9a0ad04
+            <NAME>PIX RECEBIDO - CLIENTE EXEMPLO L
+            <MEMO>PIX RECEBIDO - CLIENTE EXEMPLO LTDA
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>DEBIT
+            <DTPOSTED>20260303
+            <TRNAMT>-342.87
+            <FITID>9e9dc356c99b8f7e38ce67fb528028a8e736bad2
+            <NAME>COMPRA CARTAO - MERCADO EXEMPLO
+            <MEMO>COMPRA CARTAO - MERCADO EXEMPLO
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>DEBIT
+            <DTPOSTED>20260304
+            <TRNAMT>-289.40
+            <FITID>244f64d9c69e77670fc30498e347768980778334
+            <NAME>PAGTO BOLETO - ENERGIA EXEMPLO S
+            <MEMO>PAGTO BOLETO - ENERGIA EXEMPLO S/A
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>DEBIT
+            <DTPOSTED>20260305
+            <TRNAMT>-12.50
+            <FITID>5e03043c3ee996c3b04726597fae4b829e61be73
+            <NAME>COMPRA CARTAO - CAFE DA ESQUINA
+            <MEMO>COMPRA CARTAO - CAFE DA ESQUINA
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>DEBIT
+            <DTPOSTED>20260305
+            <TRNAMT>-12.50
+            <FITID>f81c98f0488f6f1224ede4f3ff81c35e8f87c00d
+            <NAME>COMPRA CARTAO - CAFE DA ESQUINA
+            <MEMO>COMPRA CARTAO - CAFE DA ESQUINA
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>DEBIT
+            <DTPOSTED>20260308
+            <TRNAMT>-39.90
+            <FITID>e293bbe39aee1456ce8de352d1c8e2c1709601cb
+            <NAME>TARIFA PACOTE DE SERVICOS
+            <MEMO>TARIFA PACOTE DE SERVICOS
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>CREDIT
+            <DTPOSTED>20260310
+            <TRNAMT>1150.00
+            <FITID>efa041cc470e294d6f9b4e16cc5eda59cdfd06a3
+            <NAME>TED RECEBIDA - DISTRIBUIDORA FIC
+            <MEMO>TED RECEBIDA - DISTRIBUIDORA FICTICIA ME
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>DEBIT
+            <DTPOSTED>20260312
+            <TRNAMT>-418.35
+            <FITID>3930d57301b91d0768c5a887cffe161a7be908d6
+            <NAME>PAGTO FORNECEDOR - PAPELARIA MOD
+            <MEMO>PAGTO FORNECEDOR - PAPELARIA MODELO &amp; CIA
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>CREDIT
+            <DTPOSTED>20260315
+            <TRNAMT>8.73
+            <FITID>d83707f79c482c950230e2a958a92a3d7f2159f6
+            <NAME>RENDIMENTO APLICACAO AUTOMATICA
+            <MEMO>RENDIMENTO APLICACAO AUTOMATICA
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>DEBIT
+            <DTPOSTED>20260318
+            <TRNAMT>-210.00
+            <FITID>c65437e736d1ad2d3a658d1cf743256ff013def9
+            <NAME>PIX ENVIADO - POSTO DEMONSTRACAO
+            <MEMO>PIX ENVIADO - POSTO DEMONSTRACAO
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>DEBIT
+            <DTPOSTED>20260320
+            <TRNAMT>-1800.00
+            <FITID>50826d7cf4961f2c7e8bc8e6bc709f6ef878dc89
+            <NAME>ALUGUEL SALA COMERCIAL
+            <MEMO>ALUGUEL SALA COMERCIAL
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>CREDIT
+            <DTPOSTED>20260325
+            <TRNAMT>2450.00
+            <FITID>515617b15947746a09293bc5a9536971533b39d1
+            <NAME>PIX RECEBIDO - CONSULTORIA ALFA
+            <MEMO>PIX RECEBIDO - CONSULTORIA ALFA
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>DEBIT
+            <DTPOSTED>20260328
+            <TRNAMT>-64.19
+            <FITID>a75d1d6b71ddd659dbced1af87921a5fbd08ab21
+            <NAME>COMPRA CARTAO - FARMACIA EXEMPLO
+            <MEMO>COMPRA CARTAO - FARMACIA EXEMPLO
+          </STMTTRN>
+        </BANKTRANLIST>
+        <LEDGERBAL>
+          <BALAMT>6119.02
+          <DTASOF>20260328
+        </LEDGERBAL>
+      </STMTRS>
+    </STMTTRNRS>
+  </BANKMSGSRSV1>
+</OFX>
