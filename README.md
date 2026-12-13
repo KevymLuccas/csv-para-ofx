@@ -9,6 +9,8 @@ contábeis, ERPs e ferramentas de conciliação sabem importar.
 
 Biblioteca + linha de comando, **100% biblioteca padrão do Python** (sem dependências em tempo de execução).
 
+<p align="center"><img src="docs/terminal.png" alt="csv-para-ofx rodando no terminal" width="90%"></p>
+
 ## O problema
 
 Na conciliação contábil, muitos sistemas só aceitam importar extratos em **OFX**, enquanto o internet banking
